@@ -1,10 +1,8 @@
-# Unicord Legacy
-A Discord client for legacy platforms
+# SupaCord 8.1
+A Discord client for windows phone 8.1, based on Unicord Legacy
 
 ## Get in Touch
-We have a Discord server specifically for Unicord development and testing, join here:
-
-[![Unicord](https://discordapp.com/api/guilds/648519011130408980/widget.png?style=banner2)](https://discord.gg/64g7M5Y)
+We don't have a server for this fork(Yet!)
 
 ## License
-Unicord Legacy is licensed under the [MIT License](LICENSE).
+SupaCord 8.1 is licensed under the [MIT License](LICENSE).
